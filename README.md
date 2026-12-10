@@ -47,7 +47,7 @@ Both relationships follow a one-to-many structure with referential integrity.
 
 The database contains two one-to-many relationships with referential integrity enforced.
 
-A screenshot of the Microsoft Access relationship diagram will be added to this section.
+![Estelle Glow Skincare Database Relationships](database-relationships.png)
 
 
 ## Key Database Features
