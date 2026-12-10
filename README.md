@@ -125,7 +125,21 @@ I also gained practical experience in transforming business requirements into a 
 
 ## Project Files
 
-Database files, project documentation, and screenshots will be added to this repository.
+| File | Description |
+|---|---|
+| [Estelle_Glow_Skincare.accdb](Estelle_Glow_Skincare.accdb) | Completed Microsoft Access relational database |
+| [database-relationships.png](database-relationships.png) | Database relationship diagram |
+
+## How to Use the Database
+
+1. Download the Estelle_Glow_Skincare.accdb file.
+2. Open the file using Microsoft Access on a Windows computer.
+3. Explore the tables, queries, forms, and reports.
+4. Navigate to Database Tools > Relationships to view the relational database structure.
+
+## Data Privacy
+
+Estelle Glow Skincare is a fictional business created for academic and portfolio purposes. The database contains fictional sample data and is intended for educational use.
 
 ## Author
 
