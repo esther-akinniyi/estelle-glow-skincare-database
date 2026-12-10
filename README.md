@@ -1,2 +1,142 @@
-# estelle-glow-skincare-database
-A relational database management system developed using Microsoft Access to manage customer records, products, and financial transactions, featuring relational tables, queries, forms, reports, and data integrity controls.
+# Estelle Glow Skincare – Database Management System
+
+## Project Overview
+
+Estelle Glow Skincare is a relational database management system designed and developed using Microsoft Access as a semester project at Collin College.
+
+The project focuses on managing customer information, product records, and financial transactions within a centralized database. It demonstrates the practical application of relational database design, data integrity, data retrieval, and business reporting.
+
+## Project Objectives
+
+- Design a structured relational database.
+- Centralize customer, product, and financial information.
+- Establish relationships between database tables.
+- Maintain data accuracy and consistency through referential integrity.
+- Develop user-friendly forms for data entry.
+- Create queries for data retrieval and analysis.
+- Generate reports to support business decision-making.
+
+## Tools and Technologies
+
+- Microsoft Access
+- Relational Database Management
+- Entity Relationship Diagrams (ERDs)
+- Microsoft Word – Database Documentation
+
+## Database Structure
+
+The database consists of three relational tables containing a total of 22 fields.
+
+| Table | Number of Fields | Purpose |
+|---|---:|---|
+| Customers | 7 | Stores customer information |
+| Products | 7 | Stores product information |
+| Finances | 8 | Manages financial transactions |
+| Total | 22 | |
+
+## Database Relationships
+
+The database uses primary and foreign keys to establish relationships between tables.
+
+- Customers.CustomerID → Finances.CustomerID
+- Products.ProductID → Finances.ProductID
+
+Both relationships follow a one-to-many structure with referential integrity.
+
+### Entity Relationship Diagram
+
+The database contains two one-to-many relationships with referential integrity enforced.
+
+A screenshot of the Microsoft Access relationship diagram will be added to this section.
+
+
+## Key Database Features
+
+### 1. Tables and Data Management
+
+- Structured relational tables
+- Appropriate field properties and data types
+- Primary and foreign keys
+- Organized customer, product, and financial records
+- Referential integrity
+
+### 2. Forms
+
+- User-friendly data entry interfaces
+- Calculated fields
+- Structured record management
+- Improved accessibility of database information
+
+### 3. Queries
+
+- Parameter queries
+- Crosstab queries
+- Data filtering and retrieval
+- Data aggregation and analysis
+
+### 4. Reports
+
+- Organized business reports
+- Grouped records
+- Calculated totals
+- Professional report formatting
+- Page numbering
+
+### 5. Database Maintenance
+
+- Database organization
+- Data integrity management
+- Compact and Repair Database
+
+## Technical Skills Demonstrated
+
+- Relational Database Design
+- Database Relationship Management
+- Entity Relationship Modeling
+- Data Organization
+- Data Validation and Integrity
+- Query Development
+- Form Design
+- Report Development
+- Data Aggregation
+- Database Documentation
+- Microsoft Access
+
+## Relevance to Healthcare Data Management
+
+Although this project was developed for a skincare business, the database management principles are transferable to healthcare and clinical research environments.
+
+These include:
+
+- Managing structured records
+- Maintaining accurate and consistent data
+- Establishing relationships between datasets
+- Supporting data quality and validation
+- Retrieving information through database queries
+- Generating reports for decision-making
+
+The project provides a practical foundation for developing healthcare databases, clinical data management systems, and healthcare reporting solutions.
+
+## Learning Outcomes
+
+Through this project, I strengthened my understanding of relational database development, data integrity, database relationships, and information management.
+
+I also gained practical experience in transforming business requirements into a structured database solution that supports efficient data entry, retrieval, analysis, and reporting.
+
+## Project Files
+
+Database files, project documentation, and screenshots will be added to this repository.
+
+## Author
+
+**Esther Akinniyi**
+
+Data Management Applications for Healthcare  
+Collin College | Fall 2026
+
+- [LinkedIn](https://www.linkedin.com/in/esther-akinniyi-022b2a41b/)
+- [GitHub](https://github.com/esther-akinniyi)
+
+---
+
+*Academic portfolio project demonstrating practical database design and data management skills.*
