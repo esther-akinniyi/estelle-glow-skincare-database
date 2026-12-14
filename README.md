@@ -122,6 +122,88 @@ The project provides a practical foundation for developing healthcare databases,
 Through this project, I strengthened my understanding of relational database development, data integrity, database relationships, and information management.
 
 I also gained practical experience in transforming business requirements into a structured database solution that supports efficient data entry, retrieval, analysis, and reporting.
+## Database Screenshots
+
+### 1. Database Tables
+
+The database consists of three relational tables containing 22 fields and 34 fictional records.
+
+#### Customers Table
+
+Stores customer information, contact details, and loyalty status.
+
+![Customers Table](screenshots/customers-table.png)
+
+#### Products Table
+
+Stores product information, pricing, stock quantities, and reorder levels.
+
+![Products Table](screenshots/products-table.png)
+
+#### Finances Table
+
+Stores financial transactions, customer and product references, quantities sold, transaction amounts, and payment information.
+
+![Finances Table](screenshots/finances-table.png)
+
+### 2. Database Queries
+
+The database includes three queries that demonstrate relational data retrieval, SQL joins, sorting, and conditional filtering.
+
+#### CustomerProductSales Query
+
+Combines data from the Customers, Products, and Finances tables using INNER JOIN and sorts transactions by date in descending order.
+
+**Query Results**
+
+![Customer Product Sales Query](screenshots/customer-product-sales-query.png)
+
+**SQL View**
+
+![Customer Product Sales SQL](screenshots/customer-product-sales-sql.png)
+
+#### CustomerTransactionHistory Query
+
+Retrieves customer transaction history, including transaction dates, quantities sold, total amounts, and payment status.
+
+**Query Results**
+
+![Customer Transaction History Query](screenshots/customer-transaction-history-query.png)
+
+**SQL View**
+
+![Customer Transaction History SQL](screenshots/customer-transaction-history-sql.png)
+
+#### LowStockProducts Query
+
+Identifies products whose stock quantities are less than or equal to their reorder levels.
+
+The current dataset returns no matching records because all products have sufficient inventory.
+
+**Query Results**
+
+![Low Stock Products Query](screenshots/low-stock-products-query.png)
+
+**SQL View**
+
+![Low Stock Products SQL](screenshots/low-stock-products-sql.png)
+
+### 3. Data Entry Form
+
+#### CustomerEntryForm
+
+A customized Microsoft Access form designed to provide a structured and user-friendly interface for entering, viewing, and managing customer records.
+
+![Customer Entry Form](screenshots/customer-entry-form.png)
+
+### 4. Database Report
+
+#### ProductSalesReport
+
+A structured sales report that presents customer transactions grouped by product, including product categories, transaction dates, quantities sold, sales amounts, and calculated product sales subtotals.
+
+![Product Sales Report](screenshots/product-sales-report.png)
+
 
 ## Project Files
 
