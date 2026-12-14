@@ -211,6 +211,8 @@ A structured sales report that presents customer transactions grouped by product
 |---|---|
 | [Estelle_Glow_Skincare.accdb](Estelle_Glow_Skincare.accdb) | Completed Microsoft Access relational database |
 | [database-relationships.png](database-relationships.png) | Database relationship diagram |
+| [DATA_DICTIONARY.md](DATA_DICTIONARY.md) | Complete data dictionary documenting all 22 fields, data types, keys, relationships, and business rules |
+
 
 ## How to Use the Database
 
