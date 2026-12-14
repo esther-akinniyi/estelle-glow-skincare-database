@@ -62,17 +62,21 @@ The database contains two one-to-many relationships with referential integrity e
 
 ### 2. Forms
 
-- User-friendly data entry interfaces
-- Calculated fields
-- Structured record management
-- Improved accessibility of database information
+- Customized customer data entry form
+- User-friendly data entry interface
+- Structured customer record management
+- Improved accessibility of customer information
+
 
 ### 3. Queries
 
-- Parameter queries
-- Crosstab queries
-- Data filtering and retrieval
-- Data aggregation and analysis
+- SQL queries using INNER JOIN
+- Customer and product sales analysis
+- Customer transaction history retrieval
+- Low-stock inventory identification
+- Conditional filtering and data sorting
+- Relational data retrieval and analysis
+
 
 ### 4. Reports
 
